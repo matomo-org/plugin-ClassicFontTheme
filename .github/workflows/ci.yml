@@ -19,6 +19,7 @@ jobs:
     with:
       plugin-name: ClassicFontTheme
       verify-hook: true
-      # 5.x-dev ships no PHP, only a stylesheet, so there is nothing for these two to scan.
+      # 5.x-dev ships no PHP, only a stylesheet, so there is nothing for these three to scan.
       skip-phpstan: true
       skip-license-check: true
+      skip-marketplace-lint: true
